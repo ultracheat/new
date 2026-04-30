@@ -1,0 +1,4542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS CHEATS — Premium Game Cheats</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #00f0ff;
+            --primary-dark: #0099aa;
+            --accent: #ff003c;
+            --accent-glow: #ff003c80;
+            --bg-dark: #0a0a0f;
+            --bg-card: #12121a;
+            --bg-card-hover: #1a1a28;
+            --text: #e0e0e0;
+            --text-muted: #888;
+            --gradient-1: linear-gradient(135deg, #00f0ff, #0066ff);
+            --gradient-2: linear-gradient(135deg, #ff003c, #ff6600);
+            --gradient-3: linear-gradient(135deg, #00f0ff20, #0066ff10);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Rajdhani', sans-serif;
+            background: var(--bg-dark);
+            color: var(--text);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* ANIMATED BACKGROUND */
+        .bg-grid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            background-image:
+                linear-gradient(rgba(0,240,255,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,240,255,0.03) 1px, transparent 1px);
+            background-size: 60px 60px;
+        }
+
+        .bg-glow {
+            position: fixed;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            filter: blur(150px);
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .bg-glow-1 {
+            top: -200px;
+            left: -200px;
+            background: var(--primary);
+            animation: floatGlow 15s ease-in-out infinite;
+        }
+
+        .bg-glow-2 {
+            bottom: -200px;
+            right: -200px;
+            background: var(--accent);
+            animation: floatGlow 18s ease-in-out infinite reverse;
+        }
+
+        @keyframes floatGlow {
+            0%, 100% { transform: translate(0, 0); }
+            33% { transform: translate(80px, 50px); }
+            66% { transform: translate(-40px, 80px); }
+        }
+
+        /* NAVBAR */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 0 40px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(10,10,15,0.85);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0,240,255,0.1);
+        }
+
+        .logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+            letter-spacing: 3px;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 500;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            color: #0f0;
+        }
+
+        .nav-status .dot {
+            width: 8px;
+            height: 8px;
+            background: #0f0;
+            border-radius: 50%;
+            animation: pulse-dot 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-dot {
+            0%, 100% { opacity: 1; box-shadow: 0 0 5px #0f0; }
+            50% { opacity: 0.5; box-shadow: 0 0 15px #0f0; }
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            z-index: 1;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 20px 60px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(0,240,255,0.08);
+            border: 1px solid rgba(0,240,255,0.2);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: var(--primary);
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 .gradient-text {
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+        }
+
+        .hero h1 .accent-text {
+            background: var(--gradient-2);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+        }
+
+        .hero-sub {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 50px;
+            margin-top: 50px;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat .number {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .hero-stat .label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 5px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            margin-top: 10px;
+        }
+
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 36px;
+            background: var(--gradient-1);
+            border: none;
+            border-radius: 6px;
+            color: #000;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s;
+            box-shadow: 0 0 30px rgba(0,240,255,0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 50px rgba(0,240,255,0.5);
+        }
+
+        .btn-outline {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 36px;
+            background: transparent;
+            border: 1px solid rgba(0,240,255,0.3);
+            border-radius: 6px;
+            color: var(--primary);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .btn-outline:hover {
+            background: rgba(0,240,255,0.08);
+            border-color: var(--primary);
+            transform: translateY(-2px);
+        }
+
+        /* SECTION STYLES */
+        section {
+            position: relative;
+            z-index: 1;
+            padding: 80px 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header .tag {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.75rem;
+            color: var(--primary);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .section-header h2 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.8rem);
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            max-width: 550px;
+            margin: 15px auto 0;
+        }
+
+        /* FEATURES */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-bottom: 80px;
+        }
+
+        .feature-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 35px 30px;
+            transition: all 0.4s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gradient-1);
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+
+        .feature-card:hover {
+            background: var(--bg-card-hover);
+            transform: translateY(-5px);
+            border-color: rgba(0,240,255,0.15);
+        }
+
+        .feature-card:hover::before {
+            opacity: 1;
+        }
+
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(0,240,255,0.08);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .feature-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* GAMES TOOLBAR */
+        .games-toolbar {
+            max-width: 1400px;
+            margin: 0 auto 30px;
+            padding: 0 40px;
+        }
+
+        .toolbar-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+
+        .toolbar-sort {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .toolbar-label {
+            color: #888;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-right: 4px;
+        }
+
+        .sort-btn {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: #aaa;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .sort-btn:hover {
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+            border-color: rgba(255,255,255,0.2);
+        }
+
+        .sort-btn.active {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+            box-shadow: 0 0 20px rgba(110,0,255,0.3);
+        }
+
+        .toolbar-search input {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 10px;
+            font-size: 14px;
+            width: 260px;
+            outline: none;
+            transition: all 0.2s;
+        }
+
+        .toolbar-search input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 20px rgba(110,0,255,0.2);
+            background: rgba(255,255,255,0.08);
+        }
+
+        .toolbar-search input::placeholder {
+            color: #666;
+        }
+
+        .alpha-filter {
+            display: flex;
+            gap: 4px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .alpha-btn {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            color: #666;
+            width: 38px;
+            height: 38px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .alpha-btn:hover {
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+            border-color: rgba(255,255,255,0.2);
+        }
+
+        .alpha-btn.active {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+            box-shadow: 0 0 15px rgba(110,0,255,0.3);
+        }
+
+        .alpha-btn.has-games {
+            color: #aaa;
+            border-color: rgba(255,255,255,0.15);
+        }
+
+        .filter-status {
+            text-align: center;
+            color: #888;
+            font-size: 14px;
+            margin-top: 12px;
+            min-height: 20px;
+        }
+
+        .filter-status strong {
+            color: var(--primary);
+        }
+
+        .game-card.hidden {
+            display: none !important;
+        }
+
+        /* GAME CARDS */
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+            gap: 28px;
+        }
+
+        .game-card {
+            background: var(--bg-card);
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .game-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(0,240,255,0.2);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5), 0 0 40px rgba(0,240,255,0.1);
+        }
+
+        .game-banner {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+        }
+
+        .game-banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .game-card:hover .game-banner img {
+            transform: scale(1.08);
+        }
+
+        .game-banner .overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(10,10,15,1) 0%, rgba(10,10,15,0.3) 50%, transparent 100%);
+        }
+
+        .game-badge {
+            position: absolute;
+            top: 14px;
+            right: 14px;
+            padding: 5px 14px;
+            border-radius: 50px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.65rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .badge-undetected {
+            background: rgba(0,255,100,0.15);
+            color: #0f6;
+            border: 1px solid rgba(0,255,100,0.3);
+        }
+
+        .badge-updating {
+            background: rgba(255,200,0,0.15);
+            color: #fc0;
+            border: 1px solid rgba(255,200,0,0.3);
+        }
+
+        .badge-hot {
+            background: rgba(255,0,60,0.15);
+            color: var(--accent);
+            border: 1px solid rgba(255,0,60,0.3);
+        }
+
+        .badge-multiplatform {
+            background: rgba(160,60,255,0.2);
+            color: #c084fc;
+            border: 1px solid rgba(160,60,255,0.4);
+        }
+
+        .game-info {
+            padding: 0 24px 24px;
+            position: relative;
+            margin-top: -20px;
+        }
+
+        .game-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 6px;
+            letter-spacing: 1px;
+        }
+
+        .game-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 14px 0 18px;
+        }
+
+        .game-feature-tag {
+            padding: 4px 12px;
+            background: rgba(0,240,255,0.06);
+            border: 1px solid rgba(0,240,255,0.12);
+            border-radius: 4px;
+            font-size: 0.75rem;
+            color: var(--primary);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .game-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 18px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .game-meta .users {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .game-meta .updated {
+            font-style: italic;
+        }
+
+        .btn-download {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            padding: 13px;
+            background: linear-gradient(135deg, rgba(0,240,255,0.12), rgba(0,100,255,0.12));
+            border: 1px solid rgba(0,240,255,0.25);
+            border-radius: 8px;
+            color: var(--primary);
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+        }
+
+        .btn-download:hover {
+            background: var(--gradient-1);
+            color: #000;
+            box-shadow: 0 0 30px rgba(0,240,255,0.4);
+        }
+
+        .btn-download svg {
+            width: 16px;
+            height: 16px;
+            fill: currentColor;
+        }
+
+        /* PRICING ROW */
+        .game-pricing {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            padding: 12px 16px;
+            background: rgba(0,240,255,0.04);
+            border: 1px solid rgba(0,240,255,0.08);
+            border-radius: 8px;
+        }
+
+        .game-pricing .price-main {
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+        }
+
+        .game-pricing .price-amount {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #fff;
+        }
+
+        .game-pricing .price-period {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .game-pricing .price-free {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+        }
+
+        .game-pricing .free-badge {
+            background: linear-gradient(135deg, #00ff66, #00cc55);
+            color: #000;
+            padding: 3px 12px;
+            border-radius: 50px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.6rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .game-pricing .free-note {
+            font-size: 0.7rem;
+            color: #0f6;
+            margin-top: 3px;
+        }
+
+        /* PROMO BANNER */
+        .promo-banner {
+            position: relative;
+            z-index: 1;
+            max-width: 1400px;
+            margin: 40px auto 0;
+            padding: 0 40px;
+        }
+
+        .promo-inner {
+            background: linear-gradient(135deg, rgba(0,255,100,0.08), rgba(0,240,255,0.08));
+            border: 1px solid rgba(0,255,100,0.2);
+            border-radius: 16px;
+            padding: 40px 50px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .promo-text h3 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.6rem;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .promo-text h3 .green {
+            color: #0f6;
+        }
+
+        .promo-text p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            max-width: 600px;
+        }
+
+        .btn-promo {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 36px;
+            background: linear-gradient(135deg, #00ff66, #00cc55);
+            border: none;
+            border-radius: 6px;
+            color: #000;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s;
+            white-space: nowrap;
+            box-shadow: 0 0 30px rgba(0,255,100,0.3);
+        }
+
+        .btn-promo:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 50px rgba(0,255,100,0.5);
+        }
+
+        /* PRICING SECTION */
+        .pricing-plans {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .plan-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 14px;
+            padding: 36px 30px;
+            text-align: center;
+            transition: all 0.4s;
+            position: relative;
+        }
+
+        .plan-card.popular {
+            border-color: rgba(0,240,255,0.3);
+            background: linear-gradient(180deg, rgba(0,240,255,0.06), var(--bg-card));
+        }
+
+        .plan-card.popular::before {
+            content: 'MOST POPULAR';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-1);
+            color: #000;
+            padding: 4px 18px;
+            border-radius: 50px;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.6rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .plan-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(0,240,255,0.2);
+        }
+
+        .plan-card .plan-name {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--primary);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .plan-card .plan-price {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 900;
+            margin-bottom: 4px;
+        }
+
+        .plan-card .plan-period {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin-bottom: 24px;
+        }
+
+        .plan-card .plan-features {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 28px;
+        }
+
+        .plan-card .plan-features li {
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        .plan-card .plan-features li::before {
+            content: '\2713  ';
+            color: #0f6;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+
+        @media (max-width: 768px) {
+            .promo-inner {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px 24px;
+            }
+        }
+
+        /* REVIEWS SUMMARY */
+        .reviews-summary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .reviews-big-score {
+            text-align: center;
+        }
+
+        .reviews-big-score .score {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 4rem;
+            font-weight: 900;
+            color: #fff;
+            line-height: 1;
+        }
+
+        .reviews-big-score .out-of {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-top: 4px;
+        }
+
+        .reviews-big-score .total {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.8rem;
+            color: var(--primary);
+            margin-top: 8px;
+            letter-spacing: 2px;
+        }
+
+        .reviews-bars {
+            flex: 1;
+            max-width: 400px;
+            min-width: 280px;
+        }
+
+        .review-bar-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .review-bar-row .bar-label {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            width: 20px;
+            text-align: right;
+            flex-shrink: 0;
+        }
+
+        .review-bar-row .bar-track {
+            flex: 1;
+            height: 8px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .review-bar-row .bar-fill {
+            height: 100%;
+            border-radius: 4px;
+            background: var(--gradient-1);
+            transition: width 1.5s ease;
+        }
+
+        .review-bar-row .bar-count {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            width: 50px;
+            flex-shrink: 0;
+        }
+
+        .reviews-verdict {
+            text-align: center;
+        }
+
+        .reviews-verdict .verdict-label {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: #0f6;
+            letter-spacing: 2px;
+            margin-bottom: 6px;
+        }
+
+        .reviews-verdict .verdict-sub {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .reviews-verdict .big-stars {
+            font-size: 1.8rem;
+            color: #fc0;
+            letter-spacing: 4px;
+            margin-bottom: 8px;
+        }
+
+        /* TESTIMONIALS CAROUSEL */
+        .reviews-carousel-wrapper {
+            overflow: hidden;
+            position: relative;
+            margin-bottom: 16px;
+        }
+
+        .reviews-carousel-wrapper::before,
+        .reviews-carousel-wrapper::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 60px;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .reviews-carousel-wrapper::before {
+            left: 0;
+            background: linear-gradient(to right, var(--bg-dark), transparent);
+        }
+
+        .reviews-carousel-wrapper::after {
+            right: 0;
+            background: linear-gradient(to left, var(--bg-dark), transparent);
+        }
+
+        .reviews-track {
+            display: flex;
+            gap: 20px;
+            animation: scrollReviews 60s linear infinite;
+            width: max-content;
+        }
+
+        .reviews-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes scrollReviews {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .review-card {
+            background: var(--bg-card);
+            border: 1px solid rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 24px;
+            min-width: 340px;
+            max-width: 340px;
+            flex-shrink: 0;
+        }
+
+        .review-card .stars {
+            color: #fc0;
+            font-size: 0.9rem;
+            margin-bottom: 12px;
+            letter-spacing: 3px;
+        }
+
+        .review-card .text {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+            margin-bottom: 16px;
+            font-style: italic;
+        }
+
+        .review-card .author {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .review-card .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--gradient-1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            color: #000;
+        }
+
+        .review-card .author-name {
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .review-card .author-role {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        .reviews-load-more {
+            text-align: center;
+            margin-top: 20px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        .reviews-load-more a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .reviews-summary {
+                gap: 30px;
+            }
+            .review-card {
+                min-width: 290px;
+                max-width: 290px;
+            }
+        }
+
+        /* FAQ */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 0;
+            cursor: pointer;
+            font-family: 'Orbitron', sans-serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+
+        .faq-question:hover {
+            color: var(--primary);
+        }
+
+        .faq-question .icon {
+            font-size: 1.3rem;
+            color: var(--primary);
+            transition: transform 0.3s;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            color: var(--text-muted);
+            font-size: 1rem;
+            line-height: 1.7;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 400px;
+            padding-bottom: 22px;
+        }
+
+        .faq-item.active .icon {
+            transform: rotate(45deg);
+        }
+
+        /* FOOTER */
+        footer {
+            position: relative;
+            z-index: 1;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            padding: 40px 40px 90px;
+            text-align: center;
+        }
+
+        footer .footer-logo {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 800;
+            background: var(--gradient-1);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            color: transparent;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+        }
+
+        footer .disclaimer {
+            margin-top: 20px;
+            padding: 16px 24px;
+            background: rgba(255,0,60,0.06);
+            border: 1px solid rgba(255,0,60,0.15);
+            border-radius: 8px;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+
+        /* SCROLL ANIMATIONS */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            nav {
+                padding: 0 20px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            section {
+                padding: 60px 20px;
+            }
+
+            .games-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .games-toolbar {
+                padding: 0 16px;
+            }
+
+            .toolbar-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .toolbar-search input {
+                width: 100%;
+            }
+
+            .toolbar-sort {
+                justify-content: center;
+            }
+
+            .alpha-btn {
+                width: 32px;
+                height: 32px;
+                font-size: 11px;
+            }
+
+            .hero-stats {
+                gap: 30px;
+            }
+
+            .hero-stat .number {
+                font-size: 1.6rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+        }
+
+        /* TRUST STRIP */
+        .trust-strip {
+            position: relative;
+            z-index: 1;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px 32px;
+            padding: 24px 40px;
+            background: rgba(0,240,255,0.03);
+            border-top: 1px solid rgba(0,240,255,0.06);
+            border-bottom: 1px solid rgba(0,240,255,0.06);
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .trust-icon {
+            font-size: 1.1rem;
+        }
+
+        /* URGENCY BANNER */
+        .urgency-banner {
+            position: relative;
+            z-index: 1;
+            padding: 0 40px;
+            max-width: 1400px;
+            margin: 30px auto 0;
+        }
+
+        .urgency-inner {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            padding: 20px 32px;
+            background: linear-gradient(135deg, rgba(255,0,60,0.12), rgba(255,100,0,0.1));
+            border: 1px solid rgba(255,0,60,0.3);
+            border-radius: 12px;
+            animation: urgencyGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes urgencyGlow {
+            0%, 100% { box-shadow: 0 0 15px rgba(255,0,60,0.1); }
+            50% { box-shadow: 0 0 25px rgba(255,0,60,0.2); }
+        }
+
+        .urgency-pulse {
+            width: 10px;
+            height: 10px;
+            background: var(--accent);
+            border-radius: 50%;
+            animation: pulse-dot 1.5s ease-in-out infinite;
+            flex-shrink: 0;
+        }
+
+        .urgency-text {
+            font-size: 1.15rem;
+            color: #e0e0e0;
+            text-align: center;
+            font-weight: 500;
+        }
+
+        .urgency-text strong {
+            color: #fff;
+            font-weight: 700;
+        }
+
+        #countdown-timer {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.3rem;
+            color: var(--accent) !important;
+            letter-spacing: 2px;
+        }
+
+        #slots-left {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.3rem;
+            color: var(--accent) !important;
+        }
+
+        /* STICKY CTA BAR */
+        .sticky-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            padding: 12px 24px;
+            background: rgba(10,10,15,0.95);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(0,240,255,0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+        }
+
+        .sticky-cta.visible {
+            transform: translateY(0);
+        }
+
+        .sticky-cta-text {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .sticky-cta-text strong {
+            color: #0f6;
+        }
+
+        .sticky-cta .btn-primary {
+            padding: 10px 28px;
+            font-size: 0.75rem;
+        }
+
+        @media (max-width: 768px) {
+            .trust-strip {
+                gap: 8px 20px;
+                padding: 16px 20px;
+            }
+
+            .trust-item {
+                font-size: 0.75rem;
+            }
+
+            .urgency-banner {
+                padding: 0 20px;
+            }
+
+            .urgency-text {
+                font-size: 0.8rem;
+            }
+
+            .sticky-cta {
+                flex-direction: column;
+                gap: 8px;
+                padding: 10px 16px;
+            }
+
+            .sticky-cta-text {
+                font-size: 0.8rem;
+            }
+        }
+
+        /* SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-dark);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: rgba(0,240,255,0.2);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(0,240,255,0.4);
+        }
+    </style>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1618892259434574');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1618892259434574&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+</head>
+<body>
+
+<div class="bg-grid"></div>
+<div class="bg-glow bg-glow-1"></div>
+<div class="bg-glow bg-glow-2"></div>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#" class="logo">NEXUS CHEATS</a>
+    <ul class="nav-links">
+        <li><a href="#games">Games</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-status">
+        <span class="dot"></span>
+        All Systems Online
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-badge">&#9889; First Month FREE — No Credit Card Required</div>
+    <h1>
+        <span class="gradient-text">DOMINATE</span> EVERY<br>
+        <span class="accent-text">MULTIPLAYER</span> GAME
+    </h1>
+    <p class="hero-sub">
+        Premium cheats for the most popular Steam games. Aimbot, ESP, wallhack and more — updated daily. <strong style="color:#0f6;">Try any cheat FREE for 30 days</strong>, then subscribe from $9.99/mo.
+    </p>
+    <div class="hero-buttons">
+        <a href="NexusCheat.msi" download class="btn-primary">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            Start Free Trial
+        </a>
+        <a href="#pricing" class="btn-outline">View Pricing</a>
+    </div>
+    <div class="hero-stats">
+        <div class="hero-stat">
+            <div class="number">500K+</div>
+            <div class="label">Active Users</div>
+        </div>
+        <div class="hero-stat">
+            <div class="number">65+</div>
+            <div class="label">Games Supported</div>
+        </div>
+        <div class="hero-stat">
+            <div class="number">99.8%</div>
+            <div class="label">Undetected Rate</div>
+        </div>
+        <div class="hero-stat">
+            <div class="number">24/7</div>
+            <div class="label">Support</div>
+        </div>
+    </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+    <div class="trust-item">
+        <span class="trust-icon">&#128737;</span>
+        <span>Kernel-Level Bypass</span>
+    </div>
+    <div class="trust-item">
+        <span class="trust-icon">&#9889;</span>
+        <span>Updated in &lt;1 Hour</span>
+    </div>
+    <div class="trust-item">
+        <span class="trust-icon">&#128100;</span>
+        <span>500K+ Active Users</span>
+    </div>
+    <div class="trust-item">
+        <span class="trust-icon">&#128272;</span>
+        <span>HWID Spoofer Included</span>
+    </div>
+    <div class="trust-item">
+        <span class="trust-icon">&#128274;</span>
+        <span>99.8% Undetected</span>
+    </div>
+</div>
+
+<!-- URGENCY BANNER -->
+<div class="urgency-banner">
+    <div class="urgency-inner">
+        <span class="urgency-pulse"></span>
+        <span class="urgency-text">&#128293; <strong>LIMITED OFFER:</strong> Free trial slots remaining: <strong id="slots-left">147</strong> — Offer expires in <strong id="countdown-timer">23:59:41</strong></span>
+    </div>
+</div>
+
+<!-- GAMES -->
+<section id="games">
+    <div class="section-header fade-up">
+        <div class="tag">Game Library</div>
+        <h2>SUPPORTED <span class="gradient-text">GAMES</span></h2>
+        <p>Premium paid cheats with a FREE first month for every new user. Pick your game and start dominating.</p>
+    </div>
+
+    <div class="games-toolbar fade-up">
+        <div class="toolbar-row">
+            <div class="toolbar-sort">
+                <span class="toolbar-label">Sort:</span>
+                <button class="sort-btn active" data-sort="popularity">&#128293; Popular</button>
+                <button class="sort-btn" data-sort="az">A → Z</button>
+                <button class="sort-btn" data-sort="za">Z → A</button>
+                <button class="sort-btn" data-sort="price-low">$ Low</button>
+                <button class="sort-btn" data-sort="price-high">$ High</button>
+            </div>
+            <div class="toolbar-search">
+                <input type="text" id="game-search" placeholder="&#128269; Search game..." autocomplete="off">
+            </div>
+        </div>
+        <div class="alpha-filter">
+            <button class="alpha-btn active" data-letter="ALL">ALL</button>
+            <button class="alpha-btn" data-letter="#">#</button>
+            <button class="alpha-btn" data-letter="A">A</button>
+            <button class="alpha-btn" data-letter="B">B</button>
+            <button class="alpha-btn" data-letter="C">C</button>
+            <button class="alpha-btn" data-letter="D">D</button>
+            <button class="alpha-btn" data-letter="E">E</button>
+            <button class="alpha-btn" data-letter="F">F</button>
+            <button class="alpha-btn" data-letter="G">G</button>
+            <button class="alpha-btn" data-letter="H">H</button>
+            <button class="alpha-btn" data-letter="I">I</button>
+            <button class="alpha-btn" data-letter="J">J</button>
+            <button class="alpha-btn" data-letter="K">K</button>
+            <button class="alpha-btn" data-letter="L">L</button>
+            <button class="alpha-btn" data-letter="M">M</button>
+            <button class="alpha-btn" data-letter="N">N</button>
+            <button class="alpha-btn" data-letter="O">O</button>
+            <button class="alpha-btn" data-letter="P">P</button>
+            <button class="alpha-btn" data-letter="Q">Q</button>
+            <button class="alpha-btn" data-letter="R">R</button>
+            <button class="alpha-btn" data-letter="S">S</button>
+            <button class="alpha-btn" data-letter="T">T</button>
+            <button class="alpha-btn" data-letter="U">U</button>
+            <button class="alpha-btn" data-letter="V">V</button>
+            <button class="alpha-btn" data-letter="W">W</button>
+            <button class="alpha-btn" data-letter="X">X</button>
+            <button class="alpha-btn" data-letter="Y">Y</button>
+            <button class="alpha-btn" data-letter="Z">Z</button>
+        </div>
+        <div class="filter-status" id="filter-status"></div>
+    </div>
+
+    <div class="games-grid" id="games-grid">
+
+        <!-- Roblox -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/roblox.jpg" alt="Roblox" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-multiplatform">&#127760; Multi-Platform</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR ROBLOX</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Script Hub</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 40,300,000 active</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- League of Legends -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/league-of-legends.jpg" alt="League of Legends" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-multiplatform">&#127760; Multi-Platform</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR LEAGUE OF LEGENDS</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Script</span>
+                    <span class="game-feature-tag">Orbwalker</span>
+                    <span class="game-feature-tag">Auto Dodge</span>
+                    <span class="game-feature-tag">Awareness</span>
+                    <span class="game-feature-tag">Combo Bot</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 3,200,000 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Minecraft -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/minecraft.jpg" alt="Minecraft" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-multiplatform">&#127760; Multi-Platform</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR MINECRAFT</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">X-Ray</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                    <span class="game-feature-tag">Kill Aura</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Auto Mine</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 2,100,000 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Valorant -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/valorant.jpg" alt="Valorant" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-multiplatform">&#127760; Multi-Platform</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR VALORANT</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Triggerbot</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$29.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 1,500,000 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Genshin Impact -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/genshin-impact.jpg" alt="Genshin Impact" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-multiplatform">&#127760; Multi-Platform</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR GENSHIN IMPACT</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Teleport</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Auto Play</span>
+                    <span class="game-feature-tag">Instant Kill</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 1,050,000 active</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Counter-Strike 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/counterstrike-2.jpg" alt="Counter-Strike 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; #1 STEAM</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR COUNTER-STRIKE 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">WallHack</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Triggerbot</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 882,500 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Fortnite -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/fortnite.jpg" alt="Fortnite" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-multiplatform">&#127760; Multi-Platform</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR FORTNITE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Speed Build</span>
+                    <span class="game-feature-tag">Softaim</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$29.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 400,200 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Dota 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/dota-2.jpg" alt="Dota 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR DOTA 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Zoom Hack</span>
+                    <span class="game-feature-tag">Map Hack</span>
+                    <span class="game-feature-tag">Auto Combo</span>
+                    <span class="game-feature-tag">Last Hit</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 361,400 online</div>
+                    <div class="updated">Updated 2h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- PUBG -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/pubg.jpg" alt="PUBG" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR PUBG: BATTLEGROUNDS</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 303,500 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- ARC Raiders -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/arc-raiders.jpg" alt="ARC Raiders" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; NEW</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR ARC RAIDERS</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Loot ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 152,300 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Apex Legends -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/apex-legends.jpg" alt="Apex Legends" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR APEX LEGENDS</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Item Glow</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 123,600 online</div>
+                    <div class="updated">Updated 1h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- GTA Online -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/gta-online.jpg" alt="GTA Online" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR GTA ONLINE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Mod Menu</span>
+                    <span class="game-feature-tag">Money Drop</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Teleport</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 120,800 online</div>
+                    <div class="updated">Updated 3h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Escape from Tarkov -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/escape-from-tarkov.jpg" alt="Escape from Tarkov" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR ESCAPE FROM TARKOV</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Loot ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$29.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 95,400 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Delta Force -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/delta-force.jpg" alt="Delta Force" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; NEW</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR DELTA FORCE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 93,800 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Rainbow Six Siege -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/rainbow-six-siege.jpg" alt="Rainbow Six Siege" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR RAINBOW SIX SIEGE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">WallHack</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Flash</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 87,900 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Rust -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/rust.jpg" alt="Rust" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR RUST</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                    <span class="game-feature-tag">Admin ESP</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$29.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 87,600 online</div>
+                    <div class="updated">Updated 5h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Overwatch 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/overwatch-2.jpg" alt="Overwatch 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR OVERWATCH 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Triggerbot</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 81,600 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Marvel Rivals -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/marvel-rivals.jpg" alt="Marvel Rivals" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR MARVEL RIVALS</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Triggerbot</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 76,800 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Path of Exile -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/path-of-exile.jpg" alt="Path of Exile" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR PATH OF EXILE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Maphack</span>
+                    <span class="game-feature-tag">Zoom Hack</span>
+                    <span class="game-feature-tag">Auto Flask</span>
+                    <span class="game-feature-tag">Bot</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 58,300 online</div>
+                    <div class="updated">Updated 4h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Marathon -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/marathon.jpg" alt="Marathon" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; NEW</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR MARATHON</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Loot ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 52,000 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Battlefield 6 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/battlefield-6.jpg" alt="Battlefield 6" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR BATTLEFIELD 6</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                    <span class="game-feature-tag">Vehicle ESP</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$24.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 50,300 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Team Fortress 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/team-fortress-2.jpg" alt="Team Fortress 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR TEAM FORTRESS 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Triggerbot</span>
+                    <span class="game-feature-tag">Bhop</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$9.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 49,800 online</div>
+                    <div class="updated">Updated 6h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- War Thunder -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/war-thunder.jpg" alt="War Thunder" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR WAR THUNDER</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Lead Indicator</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 49,700 online</div>
+                    <div class="updated">Updated 3h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- DayZ -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/dayz.jpg" alt="DayZ" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR DAYZ</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Loot ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 38,200 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Helldivers 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/helldivers-2.jpg" alt="Helldivers 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR HELLDIVERS 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Infinite Ammo</span>
+                    <span class="game-feature-tag">God Mode</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$17.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 35,400 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- 7 Days to Die -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/7-days-to-die.jpg" alt="7 Days to Die" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR 7 DAYS TO DIE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Item Spawn</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 31,200 online</div>
+                    <div class="updated">Updated 8h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Destiny 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/destiny-2.jpg" alt="Destiny 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR DESTINY 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Radar</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 28,600 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Palworld -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/palworld.jpg" alt="Palworld" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR PALWORLD</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">Infinite Ammo</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$17.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 28,500 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Final Fantasy XIV Online -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/final-fantasy-xiv-online.jpg" alt="Final Fantasy XIV Online" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-popular">&#9733; Popular</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR FINAL FANTASY XIV ONLINE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Teleport</span>
+                    <span class="game-feature-tag">Bot</span>
+                    <span class="game-feature-tag">ESP</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 27,700 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Left 4 Dead 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/left-4-dead-2.jpg" alt="Left 4 Dead 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR LEFT 4 DEAD 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$9.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 25,800 online</div>
+                    <div class="updated">Updated 12h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- The Finals -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/the-finals.jpg" alt="The Finals" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR THE FINALS</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">WallHack</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 25,100 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Garry's Mod -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/garrys-mod.jpg" alt="Garry's Mod" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR GARRY'S MOD</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$9.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 23,400 online</div>
+                    <div class="updated">Updated 6h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- ARK Survival Evolved -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/ark-survival-evolved.jpg" alt="ARK Survival Evolved" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-updating">&#8635; Updating</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR ARK: SURVIVAL EVOLVED</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$17.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 21,300 online</div>
+                    <div class="updated">Updating...</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Valheim -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/valheim.jpg" alt="Valheim" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR VALHEIM</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                    <span class="game-feature-tag">Item Spawn</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 20,800 online</div>
+                    <div class="updated">Updated 5h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Hunt Showdown 1896 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/hunt-showdown-1896.jpg" alt="Hunt Showdown 1896" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR HUNT: SHOWDOWN 1896</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 20,500 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Terraria -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/terraria.jpg" alt="Terraria" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR TERRARIA</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Item Spawn</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$9.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 20,200 online</div>
+                    <div class="updated">Updated 10h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Unturned -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/unturned.jpg" alt="Unturned" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR UNTURNED</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Item Spawn</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$9.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 19,800 online</div>
+                    <div class="updated">Updated 4h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Naraka Bladepoint -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/naraka-bladepoint.jpg" alt="Naraka Bladepoint" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR NARAKA: BLADEPOINT</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Cooldown</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 18,900 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Dead by Daylight -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/dead-by-daylight.jpg" alt="Dead by Daylight" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-updating">&#8635; Updating</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR DEAD BY DAYLIGHT</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Auto Skill Check</span>
+                    <span class="game-feature-tag">Item Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 18,400 online</div>
+                    <div class="updated">Updating...</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Lethal Company -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/lethal-company.jpg" alt="Lethal Company" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR LETHAL COMPANY</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Infinite Sprint</span>
+                    <span class="game-feature-tag">Teleport</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$12.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 18,100 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Black Desert Online -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/black-desert-online.jpg" alt="Black Desert Online" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-popular">&#9733; Popular</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR BLACK DESERT ONLINE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Teleport</span>
+                    <span class="game-feature-tag">Bot</span>
+                    <span class="game-feature-tag">Infinite Stamina</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 17,300 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Once Human -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/once-human.jpg" alt="Once Human" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR ONCE HUMAN</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Loot ESP</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 16,200 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Warframe -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/warframe.jpg" alt="Warframe" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR WARFRAME</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Infinite Ammo</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 15,900 online</div>
+                    <div class="updated">Updated 8h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Guild Wars 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/guild-wars-2.jpg" alt="Guild Wars 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-popular">&#9733; Popular</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR GUILD WARS 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Teleport</span>
+                    <span class="game-feature-tag">Bot</span>
+                    <span class="game-feature-tag">Auto Dodge</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$17.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 15,200 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Sea of Thieves -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/sea-of-thieves.jpg" alt="Sea of Thieves" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR SEA OF THIEVES</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">Ship ESP</span>
+                    <span class="game-feature-tag">Teleport</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 15,200 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Arma 3 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/arma-3.jpg" alt="Arma 3" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR ARMA 3</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Radar</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 15,100 online</div>
+                    <div class="updated">Updated 6h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Payday 2 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/payday-2.jpg" alt="Payday 2" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR PAYDAY 2</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Infinite Ammo</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Teleport</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$12.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 14,800 online</div>
+                    <div class="updated">Updated 5h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Bodycam -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/bodycam.jpg" alt="Bodycam" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-hot">&#128293; HOT</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR BODYCAM</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Wallhack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$19.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 12,500 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Elder Scrolls Online -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/elder-scrolls-online.jpg" alt="Elder Scrolls Online" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-popular">&#9733; Popular</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR ELDER SCROLLS ONLINE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Teleport</span>
+                    <span class="game-feature-tag">Bot</span>
+                    <span class="game-feature-tag">God Mode</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$17.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 12,400 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Deep Rock Galactic -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/deep-rock-galactic.jpg" alt="Deep Rock Galactic" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR DEEP ROCK GALACTIC</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Infinite Ammo</span>
+                    <span class="game-feature-tag">God Mode</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$12.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 12,300 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Phasmophobia -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/phasmophobia.jpg" alt="Phasmophobia" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR PHASMOPHOBIA</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Ghost Tracker</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Teleport</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$12.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 12,100 online</div>
+                    <div class="updated">Updated 3h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Lost Ark -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/lost-ark.jpg" alt="Lost Ark" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR LOST ARK</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Bot</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Teleport</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 11,500 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Squad -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/squad.jpg" alt="Squad" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR SQUAD</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 10,200 online</div>
+                    <div class="updated">Updated 8h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- No Man's Sky -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/no-mans-sky.jpg" alt="No Man's Sky" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR NO MAN'S SKY</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Infinite Resources</span>
+                    <span class="game-feature-tag">Teleport</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 10,100 online</div>
+                    <div class="updated">Updated 12h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- New World -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/new-world.jpg" alt="New World" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR NEW WORLD</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Bot</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 9,800 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Battlefield 2042 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/battlefield-2042.jpg" alt="Battlefield 2042" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-updating">&#8635; Updating</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR BATTLEFIELD 2042</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 8,500 online</div>
+                    <div class="updated">Updating...</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Hell Let Loose -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/hell-let-loose.jpg" alt="Hell Let Loose" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR HELL LET LOOSE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 8,200 online</div>
+                    <div class="updated">Updated 6h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Conan Exiles -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/conan-exiles.jpg" alt="Conan Exiles" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR CONAN EXILES</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                    <span class="game-feature-tag">Fly Hack</span>
+                    <span class="game-feature-tag">Item Spawn</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 8,100 online</div>
+                    <div class="updated">Updated 10h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Albion Online -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/albion-online.jpg" alt="Albion Online" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR ALBION ONLINE</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Bot</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                    <span class="game-feature-tag">Auto Gather</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$12.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 7,900 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Insurgency Sandstorm -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/insurgency-sandstorm.jpg" alt="Insurgency Sandstorm" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR INSURGENCY: SANDSTORM</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">No Recoil</span>
+                    <span class="game-feature-tag">Radar</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 7,200 online</div>
+                    <div class="updated">Updated 4h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Street Fighter 6 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/street-fighter-6.jpg" alt="Street Fighter 6" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR STREET FIGHTER 6</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Auto Block</span>
+                    <span class="game-feature-tag">Auto Combo</span>
+                    <span class="game-feature-tag">Frame Data</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 7,100 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- For Honor -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/for-honor.jpg" alt="For Honor" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR FOR HONOR</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Auto Parry</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Auto Block</span>
+                    <span class="game-feature-tag">Speed Hack</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$12.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 5,500 online</div>
+                    <div class="updated">Updated 8h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Mortal Kombat 1 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/mortal-kombat-1.jpg" alt="Mortal Kombat 1" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR MORTAL KOMBAT 1</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Auto Combo</span>
+                    <span class="game-feature-tag">Frame Data</span>
+                    <span class="game-feature-tag">Auto Block</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 5,200 online</div>
+                    <div class="updated">Updated today</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- Tekken 8 -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/tekken-8.jpg" alt="Tekken 8" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR TEKKEN 8</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Auto Parry</span>
+                    <span class="game-feature-tag">Frame Data</span>
+                    <span class="game-feature-tag">Auto Combo</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 5,100 online</div>
+                    <div class="updated">Updated 6h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+        <!-- SCUM -->
+        <div class="game-card fade-up">
+            <div class="game-banner">
+                <img src="img/scum.jpg" alt="SCUM" loading="lazy">
+                <div class="overlay"></div>
+                <span class="game-badge badge-undetected">&#10003; Undetected</span>
+            </div>
+            <div class="game-info">
+                <div class="game-title">CHEATS FOR SCUM</div>
+                <div class="game-features">
+                    <span class="game-feature-tag">Aimbot</span>
+                    <span class="game-feature-tag">ESP</span>
+                    <span class="game-feature-tag">Loot ESP</span>
+                    <span class="game-feature-tag">God Mode</span>
+                </div>
+                <div class="game-pricing">
+                    <div class="price-main">
+                        <span class="price-amount">$14.99</span>
+                        <span class="price-period">/ month</span>
+                    </div>
+                    <div class="price-free">
+                        <span class="free-badge">1st Month Free</span>
+                        <span class="free-note">for new users</span>
+                    </div>
+                </div>
+                <div class="game-meta">
+                    <div class="users">&#128100; 4,800 online</div>
+                    <div class="updated">Updated 12h ago</div>
+                </div>
+                <a href="NexusCheat.msi" download class="btn-download">
+                    <svg viewBox="0 0 24 24"><path d="M12 16l-6-6h4V4h4v6h4l-6 6zm-8 4h16v2H4v-2z"/></svg>
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROMO BANNER -->
+<div class="promo-banner fade-up">
+    <div class="promo-inner">
+        <div class="promo-text">
+            <h3>&#127873; <span class="green">FIRST MONTH FREE</span> FOR NEW USERS</h3>
+            <p>Register today and get full access to any cheat for 30 days — completely free. No credit card required. Cancel anytime.</p>
+        </div>
+        <a href="NexusCheat.msi" download class="btn-promo">Claim Free Trial</a>
+    </div>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+    <div class="section-header fade-up">
+        <div class="tag">Why Choose Us</div>
+        <h2>BUILT FOR <span class="gradient-text">WINNERS</span></h2>
+        <p>Industry-leading technology that keeps you safe and ahead of the competition</p>
+    </div>
+    <div class="features-grid">
+        <div class="feature-card fade-up">
+            <div class="feature-icon">&#128737;</div>
+            <h3>KERNEL-LEVEL</h3>
+            <p>Our cheats operate at kernel level, bypassing all major anti-cheat systems including VAC, EAC, and BattlEye.</p>
+        </div>
+        <div class="feature-card fade-up">
+            <div class="feature-icon">&#9889;</div>
+            <h3>INSTANT UPDATES</h3>
+            <p>Automatic updates within hours of any game patch. Stay protected and never miss a beat.</p>
+        </div>
+        <div class="feature-card fade-up">
+            <div class="feature-icon">&#128065;</div>
+            <h3>FULL ESP SUITE</h3>
+            <p>See enemies through walls with customizable ESP — boxes, skeletons, health bars, distance and more.</p>
+        </div>
+        <div class="feature-card fade-up">
+            <div class="feature-icon">&#127919;</div>
+            <h3>SMART AIMBOT</h3>
+            <p>Human-like aiming with configurable FOV, smoothing, and bone targeting for natural-looking gameplay.</p>
+        </div>
+        <div class="feature-card fade-up">
+            <div class="feature-icon">&#128272;</div>
+            <h3>HWID SPOOFER</h3>
+            <p>Included HWID spoofer protects your hardware identity. Play worry-free on any account.</p>
+        </div>
+        <div class="feature-card fade-up">
+            <div class="feature-icon">&#128268;</div>
+            <h3>EASY LOADER</h3>
+            <p>One-click injection with our sleek loader. No complex setup — just launch and play.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+    <div class="section-header fade-up">
+        <div class="tag">Subscription Plans</div>
+        <h2>SIMPLE <span class="gradient-text">PRICING</span></h2>
+        <p>Choose the plan that fits your needs. All plans include a free first month for new users.</p>
+    </div>
+    <div class="pricing-plans">
+        <div class="plan-card fade-up">
+            <div class="plan-name">Monthly</div>
+            <div class="plan-price">$9.99<span style="font-size:1rem;color:var(--text-muted);font-weight:400">+</span></div>
+            <div class="plan-period">per month / per game</div>
+            <ul class="plan-features">
+                <li>Full cheat access for 1 game</li>
+                <li>All features included</li>
+                <li>Instant updates</li>
+                <li>HWID Spoofer included</li>
+                <li>24/7 Support</li>
+                <li>First month FREE</li>
+            </ul>
+            <a href="NexusCheat.msi" download class="btn-download">Select Plan</a>
+        </div>
+        <div class="plan-card popular fade-up">
+            <div class="plan-name">3 Months</div>
+            <div class="plan-price">$24.99<span style="font-size:1rem;color:var(--text-muted);font-weight:400">+</span></div>
+            <div class="plan-period">per 3 months / per game — save 17%</div>
+            <ul class="plan-features">
+                <li>Full cheat access for 1 game</li>
+                <li>All features included</li>
+                <li>Priority updates</li>
+                <li>HWID Spoofer included</li>
+                <li>24/7 Priority Support</li>
+                <li>First month FREE</li>
+            </ul>
+            <a href="NexusCheat.msi" download class="btn-primary" style="width:100%;justify-content:center;">Best Value</a>
+        </div>
+        <div class="plan-card fade-up">
+            <div class="plan-name">Lifetime</div>
+            <div class="plan-price">$99.99<span style="font-size:1rem;color:var(--text-muted);font-weight:400">+</span></div>
+            <div class="plan-period">one-time payment / per game</div>
+            <ul class="plan-features">
+                <li>Lifetime cheat access for 1 game</li>
+                <li>All features + future features</li>
+                <li>Instant & priority updates</li>
+                <li>HWID Spoofer included</li>
+                <li>VIP Support channel</li>
+                <li>First month FREE trial</li>
+            </ul>
+            <a href="NexusCheat.msi" download class="btn-download">Select Plan</a>
+        </div>
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+    <div class="section-header fade-up">
+        <div class="tag">Community Reviews</div>
+        <h2>RATED <span class="gradient-text">4.9 / 5</span> BY OUR USERS</h2>
+        <p>Join 500,000+ satisfied customers worldwide</p>
+    </div>
+
+    <div class="reviews-summary fade-up">
+        <div class="reviews-verdict">
+            <div class="big-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <div class="verdict-label">OVERWHELMINGLY POSITIVE</div>
+            <div class="verdict-sub">Based on 4,847 verified reviews</div>
+        </div>
+        <div class="reviews-big-score">
+            <div class="score">4.9</div>
+            <div class="out-of">out of 5.0</div>
+            <div class="total">4,847 REVIEWS</div>
+        </div>
+        <div class="reviews-bars">
+            <div class="review-bar-row">
+                <span class="bar-label">5</span>
+                <div class="bar-track"><div class="bar-fill" style="width:89%"></div></div>
+                <span class="bar-count">4,314</span>
+            </div>
+            <div class="review-bar-row">
+                <span class="bar-label">4</span>
+                <div class="bar-track"><div class="bar-fill" style="width:8%"></div></div>
+                <span class="bar-count">387</span>
+            </div>
+            <div class="review-bar-row">
+                <span class="bar-label">3</span>
+                <div class="bar-track"><div class="bar-fill" style="width:2%"></div></div>
+                <span class="bar-count">98</span>
+            </div>
+            <div class="review-bar-row">
+                <span class="bar-label">2</span>
+                <div class="bar-track"><div class="bar-fill" style="width:0.7%"></div></div>
+                <span class="bar-count">31</span>
+            </div>
+            <div class="review-bar-row">
+                <span class="bar-label">1</span>
+                <div class="bar-track"><div class="bar-fill" style="width:0.4%"></div></div>
+                <span class="bar-count">17</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="reviews-carousel-wrapper">
+        <div class="reviews-track" id="reviewsTrack">
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Been using CS2 cheat for 8 months. Zero bans, smooth aimbot, the ESP is incredibly customizable. Best investment I've made."</div><div class="author"><div class="avatar">DK</div><div><div class="author-name">DarkKnight_92</div><div class="author-role">CS2 &bull; Global Elite</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Rust ESP is a total game changer. I see every player, animal, resource node. No-recoil is butter smooth. 10/10 would recommend to anyone."</div><div class="author"><div class="avatar">SV</div><div><div class="author-name">ShadowViper</div><div class="author-role">Rust &bull; 3000+ Hours</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"GTA Online mod menu is insane! Money drops, teleport, god mode — everything works perfectly. Support team helped me set it up in 5 minutes."</div><div class="author"><div class="avatar">NX</div><div><div class="author-name">NexusLord</div><div class="author-role">GTA Online &bull; Level 500+</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Apex aimbot feels so natural. The smoothing settings are perfect — nobody suspects a thing. Been climbing ranks like crazy. Absolutely worth it."</div><div class="author"><div class="avatar">AH</div><div><div class="author-name">ApexHunter</div><div class="author-role">Apex &bull; Predator</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Switched from another provider and the difference is night and day. Nexus updates within an hour of patches. Never had downtime. Incredible."</div><div class="author"><div class="avatar">ZR</div><div><div class="author-name">ZeroRecoil_</div><div class="author-role">PUBG &bull; 2500+ Hours</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"The HWID spoofer alone is worth the price. Got banned on my old provider, switched to Nexus — clean for 11 months now. Lifesaver fr."</div><div class="author"><div class="avatar">GH</div><div><div class="author-name">GhostMode99</div><div class="author-role">Rust &bull; 4200+ Hours</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div><div class="text">"Really solid cheat for R6 Siege. Wallhack is undetectable and the ESP is clean. Only 4 stars because I wish there were more color options."</div><div class="author"><div class="avatar">TC</div><div><div class="author-name">TactiCool</div><div class="author-role">R6 Siege &bull; Diamond</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Marvel Rivals cheat is perfect. Aimbot locks on heads instantly, ESP shows all enemies through walls. Went from Gold to Grandmaster in 2 weeks."</div><div class="author"><div class="avatar">MR</div><div><div class="author-name">MarvelRage</div><div class="author-role">Marvel Rivals &bull; GM</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"DayZ ESP makes survival so much easier. I can see every player, loot, and zombie from miles away. The no-recoil makes PvP a joke."</div><div class="author"><div class="avatar">SR</div><div><div class="author-name">SurvivorKing</div><div class="author-role">DayZ &bull; 1800+ Hours</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Free trial convinced me. Used it for a month, then instantly bought the 3-month plan. OW2 aimbot is the smoothest I've ever used. Clean af."</div><div class="author"><div class="avatar">OW</div><div><div class="author-name">OmegaWatch</div><div class="author-role">Overwatch 2 &bull; Top 500</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"War Thunder ESP shows enemy tanks behind buildings and hills. Lead indicator is basically a cheat code for air combat. Dominating every match."</div><div class="author"><div class="avatar">WT</div><div><div class="author-name">WarThunderPro</div><div class="author-role">War Thunder &bull; Level 100</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Hunt Showdown cheat is elite. ESP reveals every player and boss location. No recoil on the Mosin is like having an aimbot on steroids."</div><div class="author"><div class="avatar">HH</div><div><div class="author-name">HeadHunter_X</div><div class="author-role">Hunt: Showdown &bull; 6 Stars</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Helldivers 2 with god mode and infinite ammo is pure chaos. My squad thinks I'm a god. Best $17.99 I ever spent on a game enhancement."</div><div class="author"><div class="avatar">HD</div><div><div class="author-name">DemocracyNow</div><div class="author-role">Helldivers 2 &bull; Helldiver</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Delta Force cheat dropped day one and already works flawlessly. Aimbot snaps perfectly, radar shows everyone. Nexus is always first to update."</div><div class="author"><div class="avatar">DF</div><div><div class="author-name">DeltaOps</div><div class="author-role">Delta Force &bull; Beta</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"The Finals cheat is cracked. ESP + aimbot combo makes me unstoppable. Been #1 on the leaderboard every session. Customer support is S-tier."</div><div class="author"><div class="avatar">TF</div><div><div class="author-name">FinalsKing</div><div class="author-role">The Finals &bull; Diamond</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Path of Exile maphack is essential. Auto flask keeps me alive, zoom hack gives insane map awareness. Can't play without it anymore honestly."</div><div class="author"><div class="avatar">PO</div><div><div class="author-name">ExileGod</div><div class="author-role">Path of Exile &bull; 5000+ Hours</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Palworld cheat makes catching pals effortless. ESP shows all rare spawns, infinite ammo melts bosses. My friends are so confused how I'm this good."</div><div class="author"><div class="avatar">PW</div><div><div class="author-name">PalMaster</div><div class="author-role">Palworld &bull; 400+ Hours</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Naraka aimbot is on another level. The speed hack and no cooldown make me untouchable. From Bronze to Solar in 3 weeks. Absolutely insane."</div><div class="author"><div class="avatar">NB</div><div><div class="author-name">BladeRunner77</div><div class="author-role">Naraka &bull; Solar</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Sea of Thieves ESP shows every ship, player, and treasure on the map. Basically playing with a cheat map IRL. Pirate life has never been better."</div><div class="author"><div class="avatar">ST</div><div><div class="author-name">CaptainHook</div><div class="author-role">Sea of Thieves &bull; Pirate Legend</div></div></div></div>
+            <div class="review-card"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><div class="text">"Tried the free month for ARC Raiders and I'm hooked. Loot ESP shows every rare item, aimbot handles the bots and players. Already bought lifetime."</div><div class="author"><div class="avatar">AR</div><div><div class="author-name">ArcAngel</div><div class="author-role">ARC Raiders &bull; 600+ Hours</div></div></div></div>
+        </div>
+    </div>
+    <div class="reviews-load-more fade-up">
+        Showing 20 of 4,847 reviews &bull; <a href="NexusCheat.msi" download>Load more reviews</a>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+    <div class="section-header fade-up">
+        <div class="tag">FAQ</div>
+        <h2>FREQUENTLY <span class="gradient-text">ASKED</span></h2>
+    </div>
+    <div class="faq-list">
+        <div class="faq-item fade-up">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                Is it safe to use your cheats?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Yes. Our cheats use kernel-level injection and are constantly updated to stay ahead of anti-cheat systems. We include HWID spoofing to protect your hardware identity.
+            </div>
+        </div>
+        <div class="faq-item fade-up">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                How quickly do you update after a game patch?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Most cheats are updated within 1-6 hours of a game update. Critical games like CS2 and Apex are prioritized and usually updated within the first hour.
+            </div>
+        </div>
+        <div class="faq-item fade-up">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                Can I use cheats on multiple accounts?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Absolutely. Each license supports up to 3 PCs. You can use our cheats on as many game accounts as you want on those machines.
+            </div>
+        </div>
+        <div class="faq-item fade-up">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                How does the free first month work?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                New users get 30 days of full access to any cheat — completely free. No credit card required to start. After the trial ends, you can choose a subscription plan to continue. If you don't subscribe, access simply stops — no hidden charges.
+            </div>
+        </div>
+        <div class="faq-item fade-up">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                How much does it cost after the free month?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Prices vary by game: from $9.99/mo for games like TF2 up to $29.99/mo for premium titles like Rust. We support 17+ games including CS2, Marvel Rivals, Overwatch 2, Apex, and more. We also offer 3-month plans (save 17%) and lifetime access options. Check each game card or our Pricing section for exact prices.
+            </div>
+        </div>
+        <div class="faq-item fade-up">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                What payment methods do you accept?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                We accept cryptocurrency (BTC, ETH, LTC), PayPal, and major credit cards through our secure checkout process.
+            </div>
+        </div>
+        <div class="faq-item fade-up">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                Can I switch games or cancel anytime?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Yes! You can cancel your subscription at any time from your dashboard. If you want to switch to a different game, simply purchase a new subscription — your free trial applies once per account across all games.
+            </div>
+        </div>
+        <div class="faq-item fade-up">
+            <div class="faq-question" onclick="toggleFaq(this)">
+                What happens if I get banned?
+                <span class="icon">+</span>
+            </div>
+            <div class="faq-answer">
+                While our undetected rate is 99.8%, if you receive a ban while using our product, we offer a free replacement key. Our HWID spoofer ensures your hardware stays clean.
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STICKY CTA BAR -->
+<div class="sticky-cta" id="stickyCta">
+    <span class="sticky-cta-text">&#127873; <strong>First month FREE</strong> — Start your trial now</span>
+    <a href="NexusCheat.msi" download class="btn-primary">Get Free Access</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-logo">NEXUS CHEATS</div>
+    <p>&copy; 2026 Nexus Cheats. All Rights Reserved.</p>
+    <div class="disclaimer">
+        <strong>Disclaimer:</strong> This website is for educational purposes only. Using cheats in online games may violate the terms of service of game publishers and can result in permanent bans. Use at your own risk.
+    </div>
+</footer>
+
+<script>
+    // Meta Pixel - conversion on download
+    document.addEventListener('click', function(e) {
+        const link = e.target.closest('a[href="NexusCheat.msi"]');
+        if (link && typeof fbq === 'function') {
+            fbq('track', 'CompleteRegistration');
+        }
+    });
+
+    // FAQ Toggle
+    function toggleFaq(el) {
+        const item = el.parentElement;
+        item.classList.toggle('active');
+    }
+
+    // Scroll Animations
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            }
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Duplicate reviews for infinite scroll
+    const track = document.getElementById('reviewsTrack');
+    if (track) {
+        track.innerHTML += track.innerHTML;
+    }
+
+    // Smooth counter animation
+    function animateCounters() {
+        const counters = document.querySelectorAll('.hero-stat .number');
+        counters.forEach(counter => {
+            const text = counter.textContent;
+            if (text.includes('K+')) {
+                const target = parseFloat(text) * 1000;
+                animateValue(counter, 0, target, 2000, v => Math.floor(v / 1000) + 'K+');
+            } else if (text.includes('%')) {
+                const target = parseFloat(text);
+                animateValue(counter, 0, target, 2000, v => v.toFixed(1) + '%');
+            } else if (text.includes('+')) {
+                const target = parseInt(text);
+                animateValue(counter, 0, target, 2000, v => v + '+');
+            }
+        });
+    }
+
+    function animateValue(el, start, end, duration, formatter) {
+        const startTime = performance.now();
+        function update(currentTime) {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = start + (end - start) * eased;
+            el.textContent = formatter(current);
+            if (progress < 1) requestAnimationFrame(update);
+        }
+        requestAnimationFrame(update);
+    }
+
+    // Trigger counter animation when hero is visible
+    const heroObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateCounters();
+                heroObserver.disconnect();
+            }
+        });
+    });
+    heroObserver.observe(document.querySelector('.hero-stats'));
+
+    // Navbar background on scroll + sticky CTA
+    const stickyCta = document.getElementById('stickyCta');
+    window.addEventListener('scroll', () => {
+        const nav = document.querySelector('nav');
+        if (window.scrollY > 50) {
+            nav.style.background = 'rgba(10,10,15,0.95)';
+        } else {
+            nav.style.background = 'rgba(10,10,15,0.85)';
+        }
+
+        if (window.scrollY > 600) {
+            stickyCta.classList.add('visible');
+        } else {
+            stickyCta.classList.remove('visible');
+        }
+    });
+
+    // Countdown timer (resets daily at midnight)
+    function updateCountdown() {
+        const now = new Date();
+        const midnight = new Date(now);
+        midnight.setHours(23, 59, 59, 999);
+        const diff = midnight - now;
+
+        const h = Math.floor(diff / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+
+        const el = document.getElementById('countdown-timer');
+        if (el) {
+            el.textContent =
+                String(h).padStart(2, '0') + ':' +
+                String(m).padStart(2, '0') + ':' +
+                String(s).padStart(2, '0');
+        }
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    // Slowly decrease slots to create urgency
+    let slots = 147;
+    function decreaseSlots() {
+        const el = document.getElementById('slots-left');
+        if (el && slots > 23) {
+            slots -= Math.floor(Math.random() * 3) + 1;
+            if (slots < 23) slots = 23;
+            el.textContent = slots;
+        }
+        setTimeout(decreaseSlots, Math.random() * 30000 + 15000);
+    }
+    setTimeout(decreaseSlots, 8000);
+
+    // ===== GAMES FILTER & SORT =====
+    (function() {
+        const grid = document.getElementById('games-grid');
+        const cards = Array.from(grid.querySelectorAll('.game-card'));
+        const alphaBtns = document.querySelectorAll('.alpha-btn');
+        const sortBtns = document.querySelectorAll('.sort-btn');
+        const searchInput = document.getElementById('game-search');
+        const statusEl = document.getElementById('filter-status');
+
+        let currentLetter = 'ALL';
+        let currentSort = 'popularity';
+        let searchQuery = '';
+
+        function getTitle(card) {
+            return card.querySelector('.game-title').textContent.trim();
+        }
+
+        function getGameName(card) {
+            const title = getTitle(card);
+            return title.startsWith('CHEATS FOR ') ? title.slice(11) : title;
+        }
+
+        function getOnline(card) {
+            const el = card.querySelector('.users');
+            if (!el) return 0;
+            const m = el.textContent.replace(/[^0-9]/g, '');
+            return parseInt(m) || 0;
+        }
+
+        function getPrice(card) {
+            const el = card.querySelector('.price-amount');
+            if (!el) return 0;
+            return parseFloat(el.textContent.replace(/[^0-9.]/g, '')) || 0;
+        }
+
+        function getFirstLetter(title) {
+            const ch = title.charAt(0).toUpperCase();
+            if (ch >= '0' && ch <= '9') return '#';
+            return ch;
+        }
+
+        function highlightAvailableLetters() {
+            const available = new Set();
+            cards.forEach(c => {
+                const t = getGameName(c);
+                available.add(getFirstLetter(t));
+            });
+            alphaBtns.forEach(btn => {
+                const letter = btn.dataset.letter;
+                if (letter === 'ALL' || letter === '#') return;
+                btn.classList.toggle('has-games', available.has(letter));
+            });
+        }
+
+        function applyFilters() {
+            let visible = 0;
+            cards.forEach(card => {
+                const gameName = getGameName(card);
+                const firstLetter = getFirstLetter(gameName);
+                let show = true;
+
+                if (currentLetter !== 'ALL') {
+                    show = (firstLetter === currentLetter);
+                }
+
+                if (show && searchQuery) {
+                    const title = getTitle(card);
+                    show = title.toLowerCase().includes(searchQuery.toLowerCase());
+                }
+
+                card.classList.toggle('hidden', !show);
+                if (show) visible++;
+            });
+
+            if (currentLetter === 'ALL' && !searchQuery) {
+                statusEl.textContent = '';
+            } else {
+                const label = searchQuery ? `"${searchQuery}"` : `"${currentLetter}"`;
+                statusEl.innerHTML = `Showing <strong>${visible}</strong> of ${cards.length} games matching ${label}`;
+            }
+        }
+
+        function applySort() {
+            const sortedCards = [...cards];
+            switch (currentSort) {
+                case 'popularity':
+                    sortedCards.sort((a, b) => getOnline(b) - getOnline(a));
+                    break;
+                case 'az':
+                    sortedCards.sort((a, b) => getGameName(a).localeCompare(getGameName(b)));
+                    break;
+                case 'za':
+                    sortedCards.sort((a, b) => getGameName(b).localeCompare(getGameName(a)));
+                    break;
+                case 'price-low':
+                    sortedCards.sort((a, b) => getPrice(a) - getPrice(b));
+                    break;
+                case 'price-high':
+                    sortedCards.sort((a, b) => getPrice(b) - getPrice(a));
+                    break;
+            }
+            sortedCards.forEach(card => grid.appendChild(card));
+        }
+
+        alphaBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                alphaBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentLetter = btn.dataset.letter;
+                searchInput.value = '';
+                searchQuery = '';
+                applyFilters();
+            });
+        });
+
+        sortBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                sortBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                currentSort = btn.dataset.sort;
+                applySort();
+                applyFilters();
+            });
+        });
+
+        let searchTimeout;
+        searchInput.addEventListener('input', () => {
+            clearTimeout(searchTimeout);
+            searchTimeout = setTimeout(() => {
+                searchQuery = searchInput.value.trim();
+                if (searchQuery) {
+                    alphaBtns.forEach(b => b.classList.remove('active'));
+                    alphaBtns[0].classList.add('active');
+                    currentLetter = 'ALL';
+                }
+                applyFilters();
+            }, 200);
+        });
+
+        highlightAvailableLetters();
+    })();
+</script>
+
+</body>
+</html>
